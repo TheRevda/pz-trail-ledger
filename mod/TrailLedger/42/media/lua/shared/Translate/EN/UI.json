@@ -1,0 +1,19 @@
+{
+  "UI_TrailLedger_Title": "Trail Ledger",
+  "UI_TrailLedger_Heading": "PACK FOR THE RETURN TRIP",
+  "UI_TrailLedger_Scope": "Carried inventory and nested bags only. Each item counts as one unit.",
+  "UI_TrailLedger_Resource": "RESOURCE",
+  "UI_TrailLedger_Carried": "CARRIED",
+  "UI_TrailLedger_Need": "NEEDED",
+  "UI_TrailLedger_Target": "RESERVE",
+  "UI_TrailLedger_Refresh": "Refresh",
+  "UI_TrailLedger_FilterAll": "Showing all supplies",
+  "UI_TrailLedger_FilterLow": "Showing shortages only",
+  "UI_TrailLedger_Footer": "Targets save with this survivor. 0 disables a shortage. F10 toggles this window.",
+  "UI_TrailLedger_DepthWarning": "A bag exceeded the nesting limit; some contents were not counted.",
+  "UI_TrailLedger_Open": "Open Trail Ledger",
+  "UI_TrailLedger_bandages": "Clean bandages / sheets",
+  "UI_TrailLedger_batteries": "Standard batteries",
+  "UI_TrailLedger_nails": "Loose nails",
+  "UI_TrailLedger_cans": "Sealed canned food"
+}

@@ -1,0 +1,7 @@
+name=Trail Ledger
+id=TheRevdaTrailLedger
+author=TheRevda
+description=Read-only carried-supply checklist. Nested bag scanning, per-survivor targets, shortage filters and English/PT-BR text. F10 or right-click the world. Independent AI-assisted mod.
+versionMin=42.22
+modversion=0.1.0
+url=https://github.com/TheRevda/pz-trail-ledger
