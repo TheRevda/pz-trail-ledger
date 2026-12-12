@@ -1,0 +1,19 @@
+{
+  "UI_TrailLedger_Title": "Trail Ledger",
+  "UI_TrailLedger_Heading": "PREPARE A VIAGEM DE VOLTA",
+  "UI_TrailLedger_Scope": "Inventário e bolsas carregadas. Cada item conta como uma unidade.",
+  "UI_TrailLedger_Resource": "RECURSO",
+  "UI_TrailLedger_Carried": "NA MOCHILA",
+  "UI_TrailLedger_Need": "FALTAM",
+  "UI_TrailLedger_Target": "RESERVA",
+  "UI_TrailLedger_Refresh": "Atualizar",
+  "UI_TrailLedger_FilterAll": "Mostrando todos os recursos",
+  "UI_TrailLedger_FilterLow": "Mostrando apenas faltas",
+  "UI_TrailLedger_Footer": "Metas salvas por sobrevivente. 0 desativa a falta. F10 abre e fecha.",
+  "UI_TrailLedger_DepthWarning": "Uma bolsa excedeu o limite de níveis; parte do conteúdo não foi contada.",
+  "UI_TrailLedger_Open": "Abrir Trail Ledger",
+  "UI_TrailLedger_bandages": "Bandagens / panos limpos",
+  "UI_TrailLedger_batteries": "Pilhas comuns",
+  "UI_TrailLedger_nails": "Pregos soltos",
+  "UI_TrailLedger_cans": "Comida enlatada fechada"
+}

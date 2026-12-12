@@ -1,0 +1,5 @@
+TestProfile/
+Releases/
+Build/
+**/__pycache__/
+*.log

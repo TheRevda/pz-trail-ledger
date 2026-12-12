@@ -1,0 +1,12 @@
+LOG  : Lua          f:0> [TrailLedgerTest] registered opt-in native fixture
+LOG  : Lua          f:0> [TrailLedgerTest] PASS native survivor save restored edited target 5
+LOG  : Lua          f:0> [TrailLedgerTest] PASS vanilla item factories resolve dressings, battery and bag
+LOG  : Lua          f:0> [TrailLedgerTest] PASS native bag accepts nested battery
+LOG  : Lua          f:0> [TrailLedgerTest] PASS native carried dressing counted
+LOG  : Lua          f:0> [TrailLedgerTest] PASS native root and nested batteries counted
+LOG  : Lua          f:0> [TrailLedgerTest] PASS removed native item leaves scan
+LOG  : Lua          f:0> [TrailLedgerTest] PASS returned native item reenters scan
+LOG  : Lua          f:0> [TrailLedgerTest] PASS production scan does not mutate native inventory
+LOG  : Lua          f:0> [TrailLedgerTest] PASS sealed vanilla bean can counted
+LOG  : Lua          f:0> [TrailLedgerTest] PASS production UI scans native inventory
+LOG  : Lua          f:0> [TrailLedgerTest] RESULT failures=0
